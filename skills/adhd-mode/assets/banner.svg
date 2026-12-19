@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="adhd-mode: many open loops on the left become one first step on the right">
+  <rect width="1200" height="360" rx="20" fill="#17201c"/>
+  <g fill="none" stroke="#e8a15b" stroke-width="3" stroke-linecap="round">
+    <path d="M60 90c90-70 170 120 80 130S40 120 150 80s170 60 110 140-190 40-150-50 190-90 210 10-60 130-130 80 10-170 100-130 60 130 110 50"/>
+    <path d="M70 250c60 60 150 20 130-60S90 60 190 60s150 120 70 190-210 0-160-70 160-40 200 20 70 20 100-20" opacity=".55"/>
+  </g>
+  <path d="M400 180H520" stroke="#e8a15b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="536" cy="180" r="11" fill="#f5efe3"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="590" y="178" font-size="68" font-weight="700" fill="#f5efe3">adhd-mode</text>
+    <text x="592" y="226" font-size="23" fill="#b9c6bd">Many open loops in, one first step out.</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="my-claude: one shelf for custom Claude skills">
+  <rect width="1200" height="360" rx="20" fill="#17201c"/>
+  <g>
+    <rect x="80" y="118" width="38" height="152" rx="4" fill="#e8a15b"/>
+    <rect x="126" y="92" width="50" height="178" rx="4" fill="#4c7a5f"/>
+    <rect x="184" y="134" width="32" height="136" rx="4" fill="#f5efe3"/>
+    <rect x="224" y="104" width="44" height="166" rx="4" fill="#b5673a"/>
+    <rect x="276" y="126" width="36" height="144" rx="4" fill="#8fae9b"/>
+    <rect x="345" y="110" width="40" height="160" rx="4" fill="#e8a15b" transform="rotate(14 385 270)"/>
+    <path d="M60 272H460" stroke="#f5efe3" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="550" y="178" font-size="68" font-weight="700" fill="#f5efe3">my-claude</text>
+    <text x="552" y="226" font-size="23" fill="#b9c6bd">One shelf for the skills I create.</text>
+  </g>
+</svg>

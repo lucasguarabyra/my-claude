@@ -16,21 +16,17 @@ Sometimes the task is clear, the time is available, and the brain still does not
 
 ## Quick start
 
-In Claude Code, run these two commands, one at a time:
+For Claude Code on macOS or Linux, run this command in the terminal:
 
-```
-/plugin marketplace add lucasguarabyra/my-claude
-```
-
-```
-/plugin install adhd-mode@my-claude
+```bash
+mkdir -p ~/.claude/skills/adhd-mode && curl -fsSL https://raw.githubusercontent.com/lucasguarabyra/my-claude/main/skills/adhd-mode/SKILL.md -o ~/.claude/skills/adhd-mode/SKILL.md
 ```
 
-After having it installed, just say what is going on:
+Open a new session and type `/adhd-mode`, or just say what is going on:
 
 > I have 10 tasks and I don't know where to start.
 
-Claude should recognize the situation and load the skill. To call it directly, use `/adhd-mode:adhd-mode`.
+Claude should recognize the situation and load the skill. To update it later, run the same command again.
 
 ## What it does
 
@@ -97,13 +93,7 @@ The tone matters as well. The skill was written to be direct and warm, with shor
 
 ## Other ways to install
 
-**As a personal skill in Claude Code.** Copy the skill folder to your skills directory, and call it with `/adhd-mode`:
-
-```bash
-git clone https://github.com/lucasguarabyra/my-claude.git
-mkdir -p ~/.claude/skills
-cp -R my-claude/skills/adhd-mode ~/.claude/skills/
-```
+**By hand.** Download [`SKILL.md`](SKILL.md) and save it as `~/.claude/skills/adhd-mode/SKILL.md`. The name of the folder is the name of the command, so keep it as `adhd-mode`.
 
 **In the Claude app.** Compress the `skills/adhd-mode` folder as a ZIP file and upload it in the Skills area of the settings.
 

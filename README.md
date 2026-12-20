@@ -23,36 +23,15 @@ A skill is a text file with instructions that Claude loads when the situation as
 
 ## How to install
 
-In Claude Code, add this repository once:
-
-```
-/plugin marketplace add lucasguarabyra/my-claude
-```
-
-Then install the skill you want:
-
-```
-/plugin install adhd-mode@my-claude
-```
-
-After that, there is no command to memorize. Describe what you need, and Claude should load the skill when it fits.
-
-<details>
-<summary><b>Without the plugin system</b></summary>
-
-<br>
-
-Copy the skill folder to your personal skills directory:
+For Claude Code on macOS or Linux, run the command of the skill you want in the terminal. This one installs **adhd-mode**:
 
 ```bash
-git clone https://github.com/lucasguarabyra/my-claude.git
-mkdir -p ~/.claude/skills
-cp -R my-claude/skills/adhd-mode ~/.claude/skills/
+mkdir -p ~/.claude/skills/adhd-mode && curl -fsSL https://raw.githubusercontent.com/lucasguarabyra/my-claude/main/skills/adhd-mode/SKILL.md -o ~/.claude/skills/adhd-mode/SKILL.md
 ```
 
-In the Claude app, compress the skill folder as a ZIP file and upload it in the Skills area of the settings.
+Then open a new session and type `/adhd-mode`. It is also possible to only describe what you need, and Claude should load the skill when it fits. To update a skill, run its command again.
 
-</details>
+In the Claude app, compress the skill folder as a ZIP file and upload it in the Skills area of the settings.
 
 ## How it is organized
 
@@ -60,8 +39,6 @@ Each skill has its own folder, so it can be read, copied or changed without depe
 
 ```
 my-claude/
-├── .claude-plugin/
-│   └── marketplace.json     the list of skills that can be installed
 └── skills/
     └── adhd-mode/
         ├── SKILL.md         the instructions that Claude reads
